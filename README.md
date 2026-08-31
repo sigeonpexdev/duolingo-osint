@@ -27,7 +27,7 @@ thats it
 ## usage
 
 ```bash
-python3 duolingo.py
+python3 main.py
 ```
 
 type the email when it and yeah ur gonna get the thing in return
