@@ -1,4 +1,5 @@
 # duolingo-osint
+![example image](image_example.png)
 
 osint for duolingo (ouu shii 👀👀)
 
